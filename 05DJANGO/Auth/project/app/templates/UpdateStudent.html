@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+               <meta charset="UTF-8">
+               <meta name="viewport" content="width=device-width, initial-scale=1.0">
+               <title>UpdateStudent</title>
+</head>
+<body>
+               <div>
+                              <form action="{% url 'UpdateStudent' %}" method="post">
+
+                                      {% csrf_token %}  
+                                      <label for="">id</label><br>
+                                      <input type="text" name="id" id="student_id" value="{{ student.id }}"><br>
+                                      
+                                      <label for="">student name</label><br>
+                                      <input type="text" name="name" id="student_name" value="{{ student.name }}"><br>
+
+                                      <label for="">email</label><br>
+                                      <input type="email" name="email" id="student_email" value="{{ student.email }}"><br>
+
+                                      <label for="">age</label><br>
+                                      <input type="number" name="age" id="student_age" value="{{ student.age }}"><br>
+
+                                      <label for="">Address</label><br>
+                                      <input type="text" name="address" id="student_address" value="{{ student.address }}"><br>
+
+                                      <button type="submit" id="submit">Submit</button><br>
+                             </form>
+               </div>
+</body>
+</html>

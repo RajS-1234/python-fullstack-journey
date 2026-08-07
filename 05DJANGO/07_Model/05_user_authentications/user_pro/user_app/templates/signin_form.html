@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+               <meta charset="UTF-8">
+               <meta name="viewport" content="width=device-width, initial-scale=1.0">
+               <title>SIGN IN </title>
+</head>
+<body>
+              <!-- <h1>Sign In to your account</h1>
+               <h2>Don't have an account?<a href="http://127.0.0.1:8000/form/signup/">Signup</a></h2>
+
+               <form action="http://127.0.0.1:8000/form/validate-login/" method="post">
+                     
+                      {% csrf_token %}
+                      <label for="username">Username:</label>
+                      <input type="text" id="username" name="username" required>
+                      <br>
+
+                      <label for="password">Password:</label>
+                      <input type="password" id="password" name="password" required>
+                      <br>
+
+                      {% if errmsg %}
+                         <p style="color: red;">{{ errmsg }}</p>
+                      {% endif %}
+                            
+
+                      <button type="submit">submit</button>                                                                                                         
+               </form>       -->
+
+               <h1>Sign In to your account</h1>
+
+<h2>
+    Don't have an account?
+    <a href="{% url 'signup' %}">Signup</a>
+</h2>
+
+<form action="{% url 'loginvalidate' %}" method="post">
+    
+    {% csrf_token %}
+
+    <label for="username">Username:</label>
+    <input type="text" id="username" name="username" required>
+    <br><br>
+
+    <label for="password">Password:</label>
+    <input type="password" id="password" name="password" required>
+    <br><br>
+
+    {% if errmsg %}
+        <p style="color: red;">{{ errmsg }}</p>
+    {% endif %}
+
+    <button type="submit">Submit</button>
+
+</form>
+</body>
+</html>

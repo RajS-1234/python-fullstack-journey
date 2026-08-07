@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+               <meta charset="UTF-8">
+               <meta name="viewport" content="width=device-width, initial-scale=1.0">
+               <title>Registraction Form</title>
+</head>
+<body>
+               <h1>Registraction Form</h1>
+
+
+              {% comment %} 
+                   {{form.as_p}}
+              {% endcomment %}
+
+
+
+              {% comment %}
+                   <form action="">
+                       {{form.as_p}}  
+               
+                       <button type="button">submit</button>
+                    </form>
+               {% endcomment %}
+
+
+
+               {% comment %}
+               <form action="">
+                              <table>
+                                {{form.as_table}}
+                              </table>
+               </form>
+               {% endcomment %}
+
+
+
+               {% comment %}
+               <form action="">
+                    <ul>
+                         {{form.as_ul}}            
+                    </ul>           
+               </form>
+               {% endcomment %}
+
+
+
+               {% comment %}
+               <form action="">
+                   
+                    {{form.first_name}}
+                        
+               </form>
+               {% endcomment %}
+
+
+
+
+
+               {{form.as_p}}
+</body>
+</html>

@@ -1,0 +1,38 @@
+.hero{
+    width:80%;
+    margin:40px auto;
+    padding:40px;
+    background:#ffffff;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,.1);
+}
+
+.hero h1{
+    color:#0d6efd;
+}
+
+.hero p{
+    line-height:1.8;
+}
+
+.hero ul{
+    margin:20px 0;
+}
+
+.hero li{
+    margin:10px 0;
+}
+
+button{
+    padding:10px 20px;
+    margin-right:10px;
+    cursor:pointer;
+    border:none;
+    background:#0d6efd;
+    color:white;
+    border-radius:5px;
+}
+
+button:hover{
+    background:#084298;
+}

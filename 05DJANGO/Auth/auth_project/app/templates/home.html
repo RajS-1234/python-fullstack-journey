@@ -1,0 +1,51 @@
+{% extends "base.html" %} 
+{% load static %}
+
+{% block extra_head %}
+    <link rel="stylesheet" href="{% static 'css/home.css' %}">
+{% endblock %}
+
+ 
+
+{% block content %}
+<div class="hero">
+
+    <h1>🔐 Django Authentication Learning Project</h1>
+
+    <p>
+        Welcome! This project is built to learn Django Authentication from beginner to advanced.
+        Here, I am practicing how users register, log in, log out, and access protected pages.
+    </p>
+
+    <h2>📚 Topics Covered</h2>
+
+    <ul>
+        <li>✅ User Registration</li>
+        <li>✅ User Login</li>
+        <li>✅ User Logout</li>
+        <li>✅ Password Hashing</li>
+        <li>✅ Sessions & Cookies</li>
+        <li>✅ Protected Routes</li>
+        <li>✅ User Profile</li>
+        <li>✅ Role-Based Authentication</li>
+        <li>🚀 More features coming soon...</li>
+    </ul>
+
+    <h3>Start Your Learning Journey</h3>
+
+    <p>
+        Create an account or log in to test authentication features.
+    </p>
+
+    <a href="">
+        <button>Register</button>
+    </a>
+
+    <a href="">
+        <button>Login</button>
+    </a>
+
+</div> 
+
+{% endblock %}
+

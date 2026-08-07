@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+               <meta charset="UTF-8">
+               <meta name="viewport" content="width=device-width, initial-scale=1.0">
+               <title>Document</title>
+</head>
+<body>
+         <h1>Creat a new Employee</h1>
+         <form action="http://127.0.0.1:8000/form/save-Employee-form/" method="post">
+              {% csrf_token %}
+               <div>
+        <label for="eno">Employee Name</label>
+    </div>
+    <div>
+        <input type="text" name="ename" id="ename">
+    </div>
+    <div>
+        <label for="eage">Employee age</label>
+    </div>
+    <div>
+        <input type="number" name="eage" id="eage">
+    </div>
+    <div>
+        <label for="eemail">Employee Email</label>
+    </div>
+    <div>
+        <input type="email" name="eemail" id="eemail">
+    </div>
+    <div>
+        <input type="submit" value="Save">
+    </div>
+         </form>       
+</body>
+</html>

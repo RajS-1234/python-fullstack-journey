@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+               <meta charset="UTF-8">
+               <meta name="viewport" content="width=device-width, initial-scale=1.0">
+               <title>ORM CRUD OPERATION</title>
+</head>
+<body>
+  <h1>students database table</h1>
+              
+  <table>
+    <tr>
+        <th>Id</th>
+        <th>Name</th>
+        <th>Age</th>
+        <th>Email</th>
+    </tr>  
+
+    {% for student in QuerySet %}
+    <tr>
+        <td>{{ student.id }}</td>
+        <td>{{ student.name }}</td>
+        <td>{{ student.age }}</td>
+        <td>{{ student.email }}</td>
+    </tr>  
+    {% endfor %}  
+  </table>    
+  <h1>filter Object of student </h1>
+  <table>
+       <tr>
+          <th>Name </th>
+          <th>Age</th>
+          <th>Email</th>
+       </tr>
+      
+       {% for student in filter %}
+       <tr>
+          <td>{{ student.id }}</td>
+          <td>{{ student.name }}</td>
+          <td>{{ student.age }}</td>
+          <td>{{ student.email }}</td>
+      </tr>  
+      {% endfor %}
+      
+  </table>
+               
+</body>
+</html>

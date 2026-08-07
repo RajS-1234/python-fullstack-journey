@@ -1,0 +1,33 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<div id="div_table">
+               <h1>Student List</h1>
+               <table border="1">
+               <tr>
+               <th>id</th>               
+               <th>Name</th>
+               <th>Email</th>
+               <th>Age</th>
+               <th>Address</th>
+               <th>Action</th>
+               </tr>
+               {% for student in students %}
+               <tr>
+               <td>
+                  <a href="{% url 'UpdateStudent_Form' student.id %}">
+                     {{ student.id }}
+                  </a>
+               </td>
+               <td>{{ student.name }}</td>
+               <td>{{ student.email }}</td>
+               <td>{{ student.age }}</td>
+               <td>{{ student.address }}</td>
+               <td>
+                  <a href="{% url 'DeleteStudent' student.id %}" style="color: red;">Delete</a>
+               </td>
+               </tr>
+               {% endfor %}
+</table>
+</div>
+{% endblock %}

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+               <meta charset="UTF-8">
+               <meta name="viewport" content="width=device-width, initial-scale=1.0">
+               <title>STUDENT - FORM</title>
+</head>
+<body>
+               <H1>STUDENT FORM</H1>
+
+               <!-- <form action="">
+               
+                         {{form.as_p}} <br><br><br>
+
+                         <table>
+                              {{form.as_table}} <br><br><br>
+                         </table>   
+
+
+                         <ul>
+                              {{form.as_ul}} <br><br><br>
+                         </ul>
+                         
+
+               </form> <br><br><br><br> -->
+
+                <!-- {{form.first_name}}
+               {{form.last_name}}
+
+               Email : {{form.email}} -->
+               Age : {{form.age}} 
+
+             <!-- it is show only tag name not label tag -->
+              {{form.first_name.label}} <br>
+
+
+
+               {{form.first_name.id_for_label}}
+
+
+              <form action="">
+                   <label for="{{form.first_name.id_for_label}}">{{form.first_name}}</label>
+                   <input type="text">
+              </form> 
+</body>
+</html>

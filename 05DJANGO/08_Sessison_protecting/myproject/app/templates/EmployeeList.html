@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+               <meta charset="UTF-8">
+               <meta name="viewport" content="width=device-width, initial-scale=1.0">
+               <title>Document</title>
+</head>
+<body>
+
+{% extends 'menu.html' %}
+
+{% block content %}
+
+
+<h1>Employee List</h1>
+
+<table border="1">
+    <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Age</th>
+        <th>Email</th>
+        <th>Action</th>
+    </tr>
+
+    <!-- {% for s in students %}
+    <tr>
+        <td>
+            <a href="{% url 'updateEmployeeForm' %}?id={{ s.id }}">
+               {{ s.id }}
+            </a>
+        </td>
+        <td>{{ s.name }}</td>
+        <td>{{ s.age }}</td>
+        <td>{{ s.email }}</td>
+        <td>
+            <a href="{% url 'deleteEmployee' %}?id={{ s.id }}">
+                Delete
+            </a>
+        </td>
+    </tr>
+    {% endfor %} -->
+</table>
+
+{% endblock %}
+</body>
+</html>

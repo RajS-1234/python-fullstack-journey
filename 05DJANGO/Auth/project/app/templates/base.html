@@ -1,0 +1,33 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Project</title>
+    {% block css %}
+       <link rel="stylesheet" href="{% static 'css/style.css' %}">
+    {% endblock %}
+</head>
+<body>
+
+<!-- Navbar -->
+
+<nav id="nav-bar">
+               <a href="{% url 'Login_Form' %}">Login</a>
+               <a href="{% url 'SignupForm' %}">Register</a>
+               <a href="{% url 'home'%}">Home</a>
+               <a href="{% url 'student_list' %}">StudentList</a>
+               <a href="{% url 'StudentForm' %}">AddStudent</a>
+</nav>
+
+
+
+<!-- Dynamic Content -->
+{% block content %}
+{% endblock %}
+
+<!-- Footer -->
+<div class="footer">
+    <p>© 2026 LearningHub | Made by You 💪</p>
+</div>
+</body>
+</html>

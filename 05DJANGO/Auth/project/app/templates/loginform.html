@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>User Login</title>
+</head>
+<body>
+<h2>Login</h2>
+
+<form action="{% url 'Login' %}" method="post">
+
+    {% csrf_token %}
+    <label for="email">User Email id</label><br>
+    <input type="email" id="email" name="email" placeholder="Enter a email" required><br><br>
+
+    <label for="password">Password</label><br>
+    <input type="password" id="password" name="password" placeholder="Enter a password" required><br><br>
+
+    <button type="submit">Login</button>
+</form>
+
+{% if error %}
+<p style="color:red;">{{ error }}</p>
+{% endif %}
+
+<p>Don't have an account? <a href="{% url 'SignupForm' %}">Register</a></p>
+
+</body>
+</html>

@@ -1,0 +1,38 @@
+*{
+               margin: 0;
+               padding: 0;
+               box-sizing: border-box;
+}
+body{
+               font-family: 'Poppins', sans-serif;
+               background: #f5f5f5;
+}
+
+#nav-bar{
+               display: flex;
+               justify-content: end;
+               gap: 20px;
+               padding: 10px 20px;
+}
+
+#div_table{
+               width: 100%;
+               height: 100vh;
+               display: flex;
+               flex-direction: column;
+               justify-content: center;
+               align-items: center;
+               gap:10px;
+               margin-bottom: 50px;
+
+
+}
+
+
+
+ /* Features */
+      .features {
+            display: flex;
+            justify-content: space-around;
+            padding: 40px;
+        }

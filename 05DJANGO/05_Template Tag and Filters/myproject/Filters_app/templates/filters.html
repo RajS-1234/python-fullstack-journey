@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Template Filters</title>
+
+    <style>
+
+        body{
+            font-family: Arial;
+            padding: 20px;
+            background-color: #f4f4f4;
+        }
+
+        .box{
+            background: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 10px;
+        }
+
+        h2{
+            color: darkblue;
+        }
+
+    </style>
+
+</head>
+<body>
+
+    <h1>Django Template Filters Examples</h1>
+
+    <!-- upper -->
+    <div class="box">
+        <h2>Upper Filter</h2>
+
+        <p>Original : {{ name }}</p>
+
+        <p>Upper : {{ name|upper }}</p>
+    </div>
+
+
+    <!-- lower -->
+    <div class="box">
+        <h2>Lower Filter</h2>
+
+        <p>{{ name|lower }}</p>
+    </div>
+
+
+    <!-- title -->
+    <div class="box">
+        <h2>Title Filter</h2>
+
+        <p>{{ name|title }}</p>
+    </div>
+
+
+    <!-- length -->
+    <div class="box">
+        <h2>Length Filter</h2>
+
+        <p>Total Skills : {{ skills|length }}</p>
+    </div>
+
+
+    <!-- truncatechars -->
+    <div class="box">
+        <h2>Truncatechars Filter</h2>
+
+        <p>{{ description|truncatechars:15 }}</p>
+    </div>
+
+
+    <!-- wordcount -->
+    <div class="box">
+        <h2>Word Count</h2>
+
+        <p>{{ message|wordcount }}</p>
+    </div>
+
+
+    <!-- first -->
+    <div class="box">
+        <h2>First Skill</h2>
+
+        <p>{{ skills|first }}</p>
+    </div>
+
+
+    <!-- last -->
+    <div class="box">
+        <h2>Last Skill</h2>
+
+        <p>{{ skills|last }}</p>
+    </div>
+
+
+    <!-- join -->
+    <div class="box">
+        <h2>Join Filter</h2>
+
+        <p>{{ skills|join:", " }}</p>
+    </div>
+
+
+    <!-- date -->
+    <div class="box">
+        <h2>Date Filter</h2>
+
+        <p>{{ date|date:"d-m-Y" }}</p>
+    </div>
+
+
+    <!-- time -->
+    <div class="box">
+        <h2>Time Filter</h2>
+
+        <p>{{ date|time:"H:i:s" }}</p>
+    </div>
+
+
+    <!-- add -->
+    <div class="box">
+        <h2>Add Filter</h2>
+
+        <p>{{ price|add:"5000" }}</p>
+    </div>
+
+
+    <!-- default -->
+    <div class="box">
+        <h2>Default Filter</h2>
+
+        <p>{{ city|default:"No City Found" }}</p>
+    </div>
+
+
+    <!-- slice -->
+    <div class="box">
+        <h2>Slice Filter</h2>
+
+        <p>{{ name|slice:":5" }}</p>
+    </div>
+
+</body>
+</html>

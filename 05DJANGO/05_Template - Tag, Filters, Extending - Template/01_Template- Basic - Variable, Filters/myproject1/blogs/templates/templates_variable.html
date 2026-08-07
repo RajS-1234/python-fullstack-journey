@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+               <meta charset="UTF-8">
+               <meta name="viewport" content="width=device-width, initial-scale=1.0">
+               <title>Template Concept Basic</title>
+</head>
+<body>
+      <!-- this is comment but it show in browser internal code -->
+     
+      {% comment %} this comment is recommended by 
+      django developers {% endcomment %}
+
+      {# it is single line comment #}
+
+      <h1>This is Basic concept of templates How can variable can print in Html file</h1>
+
+      <p>Name : {{name}}</p>
+      <p>Age : {{age}}</p>
+
+      {% comment %} List Access {% endcomment%}
+      <p>Skill : {{skill}}</p>   
+      <p>SkillFirst : {{skill.0}}</p>  {# we can'nt access skill[i] skill.[i]#}
+      <p>Third Skill : {{skill.3}}</p>    
+      
+     {% comment %} Object Attribute {% endcomment %}
+     <p>User Name : {{user.name}}</p> {# how it is possible #}
+     <p>user Age : {{user.age}}</p>  
+
+     <h2>Blog Information</h2>
+     <p>Tittle : {{blogs.tittle}}</p>
+     <p>Created_at : {{blogs.created_at}}</p>
+     <p>Content : {{blogs.content}}</p>
+     <p>Content : {{blogs.content|safe}}</p>
+
+     {% comment %} Default Value {% endcomment %}
+     <p>Default value : {{empty_value|default:"No value provided"}}</p>
+     <p>Default value : {{empty_value|default_if_none:"No value"}}</p>
+
+
+     {% comment %}Nested Variable Access {% endcomment %}
+     <p>auther name :{{blogs.auther.name}}</p>
+     
+</body>
+</html>

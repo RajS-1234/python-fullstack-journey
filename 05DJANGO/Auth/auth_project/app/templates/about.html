@@ -1,0 +1,73 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block extra_head %}
+    <link rel="stylesheet" href="{% static 'css/about.css' %}">
+{% endblock %}
+
+{% block content %}
+
+<section class="about-container">
+
+    <div class="about-card">
+
+        <h1>📘 About This Project</h1>
+
+        <p class="intro">
+            Welcome to my <strong>Django Authentication Learning Project</strong>.
+            This project is built to understand how authentication works in Django,
+            from beginner to advanced concepts.
+        </p>
+
+        <h2>🎯 Project Goal</h2>
+
+        <p>
+            My goal is to learn how to build secure web applications using Django.
+            I am implementing authentication features step by step while following
+            Django's best practices.
+        </p>
+
+        <h2>📚 What I'm Learning</h2>
+
+        <div class="topics">
+
+            <div class="topic-card">
+                <h3>👤 User Authentication</h3>
+                <p>Register, Login, Logout, Password Management</p>
+            </div>
+
+            <div class="topic-card">
+                <h3>🔒 Security</h3>
+                <p>CSRF Protection, Password Hashing, Sessions & Cookies</p>
+            </div>
+
+            <div class="topic-card">
+                <h3>🛡 Authorization</h3>
+                <p>Permissions, Groups, Protected Views</p>
+            </div>
+
+            <div class="topic-card">
+                <h3>🚀 Future Learning</h3>
+                <p>Django REST Framework, JWT Authentication, Deployment</p>
+            </div>
+
+        </div>
+
+        <div class="quote">
+            <h2>💡 Learning Quote</h2>
+            <p>
+                "Every secure web application begins with a strong authentication system."
+            </p>
+        </div>
+
+        <div class="footer-text">
+            <p>
+                ❤️ Built with Django for learning and practice.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+{% endblock %}

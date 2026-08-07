@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+               <meta charset="UTF-8">
+               <meta name="viewport" content="width=device-width, initial-scale=1.0">
+               <title>Document</title>
+</head>
+<body>
+              {% extends 'menu.html' %}
+              {% block content%}
+               <h1>Employee List</h1>
+               <table>
+                 <tr>
+                    <th>Name</th>
+                    <th>Age</th>
+                    <th>Email</th>
+                 </tr>
+
+                 {% for s in students %}
+                 <tr>
+
+                   <td>
+                      <a href="http://127.0.0.1:8000/form/updateEmployeeform/?id={{s.id}}">{{s.id}}  </a>
+                   </td>
+                   
+                   <td>{{s.name}}</td>
+                   <td>{{s.age}}</td>
+                   <td>{{s.email}} <a href="http://127.0.0.1:8000/form/deleteEmployee/?id={{s.id}}"> Delete </a></td>                     
+                
+                 </tr>
+                {% endfor %}
+               </table>
+               {% endblock %}
+             
+</body>
+</html>

@@ -1,0 +1,64 @@
+ {% load static %} 
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Django Authentication Project</title>
+    <link rel="stylesheet" href="{% static 'css/base.css' %}">
+    {% block extra_head %}
+    {% endblock %}
+    
+
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+
+        <div class="logo">
+            <a href="">🔐 AuthProject</a>
+        </div>
+
+        
+<ul class="nav-links">
+    <li><a href="{% url 'home' %}">Home</a></li>
+    <li><a href="{% url 'about' %}">About</a></li>
+    <li><a href="{% url 'contact' %}">Contact</a></li>
+
+    {% if user.is_authenticated %}
+        <li>
+            <span class="welcome-text">
+                Welcome, {{ user.username }}
+            </span>
+        </li>
+        <li>
+            <a href="{% url 'logout' %}" class="logout-btn">Logout</a>
+        </li>
+    {% else %}
+        <li>
+            <a href="{% url 'signin' %}" class="login-btn">Login</a>
+        </li>
+        <li>
+            <a href="{% url 'signup' %}" class="signup-btn">Sign Up</a>
+        </li>
+    {% endif %}
+</ul>
+    </nav> 
+
+    <!-- Main Content -->
+    <main class="container">
+        {% block content %}
+        {% endblock %}
+    </main>
+
+    <!-- Footer -->
+     <footer>
+        <p>© 2026 Django Authentication Project | Learning Django Step by Step 🚀</p>
+    </footer>
+
+</body>
+</html> 
+

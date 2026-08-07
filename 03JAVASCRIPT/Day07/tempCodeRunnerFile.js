@@ -1,1 +1,0 @@
-console.log(names.toString());
