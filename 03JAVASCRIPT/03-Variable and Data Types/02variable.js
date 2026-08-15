@@ -1,22 +1,22 @@
 // how to make variable 
 
-// var a=5;
-// let b=8;
-// const c=10;
-// d=12;
+var a=5;
+let b=8;
+const c=10;
+d=12;
 
-
+console.log("a=",a , "b=", b, "c=", c, "d=", d);
 
 
 // Diff b/w let and var
 
 
 // var -it is old Method to create variable
+// let is new modern method to create a new variable , best for practice
 // var is function-scoped
 // let is block-scoped
 
 // 1. scope based
-
 
 // function f1()
 // {
@@ -58,7 +58,7 @@
 
 // window is predefined object ,ye Node.js me nahi milega ye browser specific hai
 // browser es window ko ek object se repersent karta hai
-// var key ke help se variable banane par wo ban jata hai window object ka property 
+// var keyword ke help se variable banane par wo ban jata hai window object ka property 
 
 
 // javascript code run in two step
@@ -67,7 +67,6 @@
 
 // which variable make from var keyword then when javascript scan code var variable store undefined
 // undefined - specail value
-
 
 
 

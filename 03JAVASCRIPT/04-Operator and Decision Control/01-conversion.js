@@ -18,11 +18,9 @@
 // console.log(Number(false));
 
 
-// console.log(Number(null));
-// console.log(Number(undefined));
+// console.log(Number(null)); // 0
+// console.log(Number(undefined)); // NaN
 
-// null--> 0
-//  undefined-->NaN
 
 
 // Number -> String
@@ -31,10 +29,11 @@
 // let b=String(a);
 // console.log(b);
 // console.log(typeof b);
-// "true"
-// true
 
-//console.log(typeof String(undefined));
+// const c = null;
+// console.log(String(c));
+
+// console.log(typeof String(null));
 
 
 // Boolean convert karunga
@@ -42,16 +41,17 @@
 // console.log(Boolean(0));
 // console.log(Boolean(""));
 // console.log(Boolean(null));
+// console.log(Boolean(undefined));
 
 // 1: null is loosely equal to undefined only
 
 
-console.log(null==undefined);
-console.log(null===undefined);
-console.log(null==0);
-console.log(null=="");
-console.log(null==false);
-console.log(null==true);
+// console.log(null==undefined);
+// console.log(null===undefined);
+// console.log(null==0);
+// console.log(null=="");
+// console.log(null==false);
+// console.log(null==true);
 
 // double equal(==) does'nt consider data types ,it try to convert the data
 // tripple equal(===) it consider data types of variable ,yani dono ka data type same hona chahiye tab compare hoga

@@ -34,6 +34,7 @@
 
 // undefined
 
+// console.log("--------------------- let");
 // let user;
 // let x=undefined;
 // console.log(typeof user);
@@ -41,9 +42,12 @@
 // console.log(x);
 // console.log(user);
 
+
 // const p;
 // console.log(p);
 
+
+// console.log("------------------ var");
 // var y;
 // console.log(typeof y);
 // console.log(y);
@@ -84,10 +88,7 @@
 
 // Non Primitive Data type
 
-
-
 // array, object, function
-
 
 // object
 
@@ -96,37 +97,45 @@
 // user object type ke data contain kar raha hai
 // object unorderlist and orderlist
 
-// let user = {
-//     name:"Rohit",
-//     account:12312,
-//     age:18,
-//     category:'gen'
+let user = {
+    name:"Rohit",
+    account:12312,
+    age:18,
+    category:'gen'
 
 // //         0:"Rohit",
 // //         1:12312,
 // //         2:18,
+// //
 // //         3:'gen'
 
-// }
-// console.log(typeof user);
-// console.log(user)
-// console.log(user['name'],x.age);
-// console.log(Object.prototype.toString.call(user));
+}
+
+
+console.log(user)
+console.log(user['name'],user.age);
+console.log(typeof user);
+console.log(user.constructor.name);
+console.log(user instanceof Object);    
+console.log(Object.prototype.toString.call(user));
+
 
 
 // array
 
-// array is a specail case of object
+// array is a specail case of Object class
 // array order list 
 
 // let arr = [10,20,11,"Rohit",true];
-// console.log(Object.prototype.toString.call(arr));
+// // console.log(Object.prototype.toString.call(arr));
 // console.log(typeof arr);  // object
-// console.log(typeof user);
+// console.log(typeof user); // object
 
 // console.log(Array.isArray(arr));
-// console.log(Array.isArray(arr));
+// console.log(arr instanceof Array);
+// console.log(arr.constructor.name);
 // console.log(arr);
+
 
 // defenetly it is an array but technicaly  it is a an object
 
@@ -149,10 +158,10 @@
 // // Arr,OB,FUN-INTERNALLY OBJECT
 // // why type of function is function not a object
 
-function f1()
-{
-        console.log("MysirG");
-}
+// function f1()
+// {
+//         console.log("MysirG");
+// }
 
 // This function can have properties:
 

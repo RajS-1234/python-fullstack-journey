@@ -63,15 +63,17 @@
 
 // comparison operator
 
-// let x=20;
-// let y=10;
+// >  <  >=  <=  ==  !=  ===  !==
 
-// console.log(x>y);
-// console.log(x>=y);
-// console.log(x<y);
-// console.log(x<=y);
-// console.log(x==y);
-// console.log(x===y);
+let x=20;
+let y=10;
+
+console.log(x>y);
+console.log(x>=y);
+console.log(x<y);
+console.log(x<=y);
+console.log(x==y);
+console.log(x===y);
 
 // type check(dono same type ke hone chaiye ===, uske baad wo comparison)
 // number and string compare(string convert number)
