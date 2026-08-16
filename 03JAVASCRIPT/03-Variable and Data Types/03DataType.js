@@ -7,6 +7,10 @@
 
 //number
 
+/**
+ The lowercase number represents actual data. It is the primitive data type that JavaScript uses to store any kind of number—whether it is an integer, a decimal, a negative number, or special values like NaN (Not a Number) and Infinity.
+ */
+
 // let a = 10;
 // let b = 2.36;
 // console.log(a,b);

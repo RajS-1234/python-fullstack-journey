@@ -39,11 +39,11 @@
 
 // Timestamp
 
+const now=Date.now();
+console.log(now)
+const dates=new Date(1769699469453);
 
-// const now=Date.now();
-// const dates=new Date(1769699469453);
-
-// console.log(dates.toString());
+console.log(dates.toString());
 // console.log(dates);
 // console.log(now);
 

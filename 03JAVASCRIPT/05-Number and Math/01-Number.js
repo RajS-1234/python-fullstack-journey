@@ -13,20 +13,22 @@
 // 1. Infinity
 // → Represents a number greater than any number
 // Example:
-// console.log(1/0); // Infinity
+console.log(1/0); // Infinity
 
 
 // 2. -Infinity
 // → Represents a number smaller than any number
 // Example:
-// console.log(-1 / 0); // -Infinity
+console.log(-1 / 0); // -Infinity
 
 // 3. NaN (Not a Number)
 // → Represents an invalid number result
 // Example:
-// console.log("abc" / 2); // NaN
+console.log("abc" / 2); // NaN
+console.log(typeof NaN); // number
+console.log(Number)
 
-
+// Because NaN is a special numeric value defined by the JavaScript Number representation.
 
 
 // You can use four types of number literals: decimal, binary, octal, and hexadecimal.
@@ -44,7 +46,6 @@
 
 // let num = 0b1010;
 // console.log(num); // 10
-
 
 // 3. Octal (Base 8)
 // Numbers from 0–7
@@ -92,25 +93,25 @@
 
 
 
-let a=10;
-console.log(a);
-console.log(typeof a);
+// let a=10;
+// console.log(a);
+// console.log(typeof a);
 
-let b=398745612.6821;
-console.log(b);
-console.log(typeof b);
+// let b=398745612.6821;
+// console.log(b);
+// console.log(typeof b);
 
-// 1.toString()	Converts number to string
-let str=a.toString();
-console.log(str);
-console.log(typeof str);
+// // 1.toString()	Converts number to string
+// let str=a.toString();
+// console.log(str);
+// console.log(typeof str);
 
 
-// 2.toFixed(digit)	Rounds with fixed decimals and returns a string
-// digits = how many numbers you want after decimal
-let c=b.toFixed(2);
-console.log(c)
-console.log(typeof c)
+// // 2.toFixed(digit)	Rounds with fixed decimals and returns a string
+// // digits = how many numbers you want after decimal
+// let c=b.toFixed(2);
+// console.log(c)
+// console.log(typeof c)
 
 
 // toprecision(digit)	Formats a number to a specified lengthth and returns a string
