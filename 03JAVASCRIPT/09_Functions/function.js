@@ -88,9 +88,9 @@
 // ()=> {}
 
 
-const addNumber= (num1,num2)=> {
-      return num1+num2;
-}
+// const addNumber= (num1,num2)=> {
+//       return num1+num2;
+// }
 
 // console.log(addNumber);
 // console.log(addNumber(3,4));
@@ -99,7 +99,8 @@ const addNumber= (num1,num2)=> {
 // arr.sort((a,b))=>a-b);
 // console.log(arr);
 
-// const addNumber= (num1,num2)=> num1+num2;
+
+// const addNumber= (num1,num2)=>   num1+num2;
 
 // console.log(addNumber);
 // console.log(addNumber(5,6));
@@ -112,6 +113,7 @@ const addNumber= (num1,num2)=> {
 
 
 // if we have single parameter, no need of this ()
+
 // const squareNumber = num => num*num;
 
 

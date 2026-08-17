@@ -15,6 +15,9 @@
 // // How to Access (read)
 
 // console.log(user);
+// console.log(user["name"])
+// console.log(user.name)
+// // console.log(user[name])
 // console.log(user.age);
 // console.log(user["age"]);
 // console.log(user["home address"]);
@@ -25,7 +28,7 @@
 
 // // update
 
-// user.aadhar=123456;
+// user.aadhar=123456; // if element does'nt exit then insert into the object otherwise update the element 
 // user.age=22;
 // console.log(user);
 
@@ -33,7 +36,9 @@
 // // // delete
 
 // delete user.emailId;
+// delete user.salary; // if key does'nt exit then nothing happens 
 // console.log(user);
+
 
 
 
@@ -58,9 +63,11 @@
 // console.log(Object.entries(user));
 
 
+
 // for(let keys in user){
 //                console.log(keys,user[keys]);
 // }
+
 
 // user.keys user["name"] user["age"]
 
@@ -70,12 +77,14 @@
 //                console.log(keys)
 // }
 
+
 // also we can use as a indexing
 
 // const arr=Object.keys(user);
 // for(let i=0;i<arr.length;i++){
 //                console.log(arr[i]);
 // }
+
 
 // for(let values of Object.values(user)){
 //     console.log(values);
@@ -91,6 +100,7 @@
 
 // const name = user.name;
 // const age = user.age;
+
 
 
 // // object ko destructing karna
@@ -113,7 +123,7 @@
 //         emailId: "negi@gmail.com",
 //         amount: 3400,
 //         greeting: function() {
-//            console.log(`Strike is coming on 18 october ${this.name}`);
+//            console.log(`Strike 11 is coming on 18 october ${this.name}`);
 //            return 20;
 //         }
 // }
@@ -132,7 +142,8 @@
 // user2.greeting=user.greeting;
 // const raj=user.greeting();
 // console.log(raj);
-// user2.greeting();               // dout
+// // user2.greeting();               // dout
+// console.log(user2.greeting());
 
 // user.greeting();
 // console.log(user);
@@ -141,22 +152,22 @@
 
 // nested object
 
-const user ={
-        name: "rajneesh",
-        age: 20,
-        emailId: "rajneesh@gmail.com",
-        amount: 3400,
-        address: {
-            city: "Siwan",
-            state: "Bihar",
-        }
-}
+// const user ={
+//         name: "rajneesh",
+//         age: 20,
+//         emailId: "rajneesh@gmail.com",
+//         amount: 3400,
+//         address: {
+//             city: "Siwan",
+//             state: "Bihar",
+//         }
+// }
 
 
-const user2={...user};
-user2.name="Mohan";
-user.address.city="siwan jila";
-console.log(user2);
+// const user2={...user};
+// user2.name="Mohan";
+// user.address.city="siwan jila";
+// console.log(user2);
 
-console.log(user);
+// console.log(user);
 // console.dir(user);

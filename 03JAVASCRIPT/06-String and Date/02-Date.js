@@ -1,11 +1,12 @@
 // Date
+// console.log(Date());
 
-// const now=new Date();
+const now=new Date();
 
-// console.log(now); // universal time 
-// console.log(now.toString()); // India Standard Time
-// console.log(now.toISOString());
-// console.log(now.toLocaleString()); // Local indian time
+console.log(now); //Z means UTC (Coordinated Universal Time).
+console.log(now.toString()); // India Standard Time
+console.log(now.toISOString());
+console.log(now.toLocaleString()); // Local indian time
 
 
 // these all function give time Local
@@ -14,7 +15,7 @@
 // console.log(now.getDate());
 // console.log(now.getFullYear());
 // console.log(now.getMonth()); 
-// console.log(now.getHours());
+// console.log(now.getHours()); 
 // console.log(now.getMinutes());
 // console.log(now.getSeconds()); 
 
@@ -39,11 +40,11 @@
 
 // Timestamp
 
-const now=Date.now();
-console.log(now)
-const dates=new Date(1769699469453);
+// const now=Date.now();
+// console.log(now)
+// const dates=new Date(1769699469453);
 
-console.log(dates.toString());
+// console.log(dates.toString());
 // console.log(dates);
 // console.log(now);
 

@@ -7,13 +7,11 @@
 
 // console.log(marks1,marks2,marks3,marks4);
 
-
 // let marks=[100,50,70,80];
 
 
 // // console.log(marks);
-// // console.log(marks.length);
-
+// console.log(marks.length);
 
 
 
@@ -22,7 +20,7 @@
 // console.log(arr);
 
 
-// Array indexing
+// // Array indexing
 // console.log(arr[0],arr[1],arr[2]);
 // console.log(typeof arr);
 
@@ -99,14 +97,22 @@
 
 
 // slice(start,end)
+
 // const arr = [10,30,50,90,11];
+
 // const arr2 = arr.slice(1,4);
 // console.log(arr2);
 // console.log(arr);
+
+
 // // // splice(start,end,new Element) change org arr
+// important concept we can start index from zero and alo smaller then zero, 
+// end index - start from the size of array and greater then array of size
+
 // const arr3=arr.splice(1,3,"rajneesh","jhrf");
 // console.log(arr3);
 // console.log(arr);
+
 
 
 // for(let num of arr.slice(0))
@@ -117,9 +123,9 @@
 
 
 // concat()
-const arr1=[1,2,3,4,5];
-const arr2=[7,8,9,10,11];
-const arr3=[13,14,15,16,15];
+// const arr1=[1,2,3,4,5];
+// const arr2=[7,8,9,10,11];
+// const arr3=[13,14,15,16,15];
 
 // const arr4=arr1.concat(arr2); // return a new Array
 // // console.log(typeof arr4);
@@ -133,8 +139,8 @@ const arr3=[13,14,15,16,15];
 
 
 // // spread operator
-const arr6 = [...arr1,...arr2,...arr3]; // this operator used only array
-console.log(arr6); 
+// const arr6 = [...arr1,...arr2,...arr3]; // this operator used only array
+// console.log(arr6); 
 
 
 
@@ -142,12 +148,12 @@ console.log(arr6);
 const names = ["Alice", "raj","Bob","Mohit", "Charlie","Bob"];
 
 // tostring() - convert all element into single string 
-console.log(names.toString());
-console.log(names)
-console.log(names.join("-"));
-console.log(names.indexOf("Bob"));
-console.log(names.lastIndexOf("Bob"));
-console.log(names.includes("Bobs"));
+// console.log(names.toString());
+// console.log(names)
+// console.log(names.join("-"));
+// console.log(names.indexOf("Bob"));
+// console.log(names.lastIndexOf("Bob"));
+// console.log(names.includes("Bobs"));
 
 
 
@@ -161,10 +167,10 @@ console.log(names.includes("Bobs"));
 
 
 // const a = ["101","90","80","32","91"];
-// const arr = [10,"Rohit","Mohan",true];
+const arr = [10,"Rohit","Mohan",true];
 
-// arr.sort();
-// console.log(arr);
+arr.sort();
+console.log(arr);
 
 //sort(); // sort ye number nahi dhekhta hai as a character treat karta hai
 // why make this type of rule
