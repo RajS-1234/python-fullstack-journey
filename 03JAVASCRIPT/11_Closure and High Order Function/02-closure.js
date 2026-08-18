@@ -5,12 +5,16 @@
 //          return 20;    
      
 //      }
-// //      return increment();
+//      return increment();
 // //      increment();
 // }
+
 // console.log(CreateCounter());
 
 
+
+
+//  closure apne outer scope ke variable use hota hai usko remember rakhta hai
 
 
 
@@ -26,8 +30,8 @@
 
 // }
 
-// console.log(count); // Error
-// increment(); // Error - increment is not defined in this scope
+// // console.log(count); // Error
+// // increment(); // Error - increment is not defined in this scope
 
 // const counter=CreateCounter();
 // console.log(counter());
@@ -99,8 +103,6 @@
 // }
 // user.balance="Rajneesh"; // developer can mistake
 
-
-
 // console.log(user.getBalance());
 // console.log(user.deposit(300));
 // console.log(user.withdraw(200));
@@ -113,38 +115,33 @@
 
 
 
+// function createBankAccount() {
 
+//     let  balance = 500;  
 
+//     return {
+//       deposit : function(amount) {
+//             if(typeof amount==="number" && amount>0) {
+//                    balance+=amount;
+//                    return balance;
+//             }
+//       },
+//       withdraw : function(amount) {
+//             if(typeof amount==="number" && amount>0 && balance>=amount) {
+//                   balance-=amount;
+//                   return balance;
+//             }
+//       } ,
+//       getBalance : function() {
+//             return balance;
+//       }
+//   }
+//   return user;
+// }
 
-
-
-function createBankAccount() {
-
-    let  balance = 500;  
-
-    return {
-      deposit : function(amount) {
-            if(typeof amount==="number" && amount>0) {
-                   balance+=amount;
-                   return balance;
-            }
-      },
-      withdraw : function(amount) {
-            if(typeof amount==="number" && amount>0 && balance>=amount) {
-                  balance-=amount;
-                  return balance;
-            }
-      } ,
-      getBalance : function() {
-            return balance;
-      }
-  }
-  return user;
-}
-
-// console.log(balance);
-const customer=createBankAccount();
-console.log(customer);
-console.log(customer.getBalance());
-console.log(customer.deposit(300));
+// // console.log(balance);
+// const customer=createBankAccount();
+// console.log(customer);
+// console.log(customer.getBalance());
+// console.log(customer.deposit(300));
 

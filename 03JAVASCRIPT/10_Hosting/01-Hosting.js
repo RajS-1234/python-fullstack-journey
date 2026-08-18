@@ -1,21 +1,22 @@
-// code Run-- Execution Context
+// code Run-- Execution Context create
 // 1. Memory allocation
 // 2. Execution Phase
 
-// Momory Allocation
+// 1.Momory Allocation
 // a = undefined
 // b = undefined
 // addNumber = fnCode
 // sumResult1 = undefined
 // sumeResult2 = undefined
 
-// Execution Phase
+// 2.Execution Phase
 
 // a = 10
 // b = 20
 // addNumber = fnCode
 // sumResult1 = 30
 // sumeResult2 = 9
+
 
 
 
@@ -57,7 +58,6 @@
 
 
 // console.log(a); // Error
-
 let a=10;
 const b=20;
 console.log(a);

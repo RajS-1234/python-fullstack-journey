@@ -1,52 +1,47 @@
-// foreach(call fun,index,Array)
+// filter 
 
- 
 
-// arr.forEach((number)=>{
-//         console.log(number);       
+const arr=[10,20,30,40,50];
 
-// })
+const newArr = arr.filter((num)=> num > 15);
 
-// object me key hota hai and key me function bhu ho sakta hai
+console.log(newArr)
 
-// filter - org array me kuc selected element ko select karna chahta hu
-// return a new array
 
-// const arr=[10,20,30,40,50,60,70,80,90];
-// const newArr=arr.filter((number)=> number >25);
-// console.log(newArr);
-// const obj= {
-//       name : "Rajneesh kumar",
-//       deposit : function(amount) {
-//               console.log(amount); 
-//       }         
+
+// 2. Implement the custom filtering function
+// this custom function only define for the this array 
+
+arr.filtering = function (callback) {
+  let newArr = [];
+  
+  for (let data of this) {
+    console.log(data); // Logs each element as it loops
+    
+    if (callback(data)) {
+      newArr.push(data);
+    }
+  }
+  
+  return newArr;
+};
+
+// 3. Execute and test the function
+console.log(arr.filtering((num) => num < 30)); 
+// Output: [10, 25, 5]
+
+
+// define custom filter function for every array 
+
+// Array.prototype.arr.filtering = function() {
+//                // same line of code 
 // }
-// obj.deposit();
-
-// // filtering(callback)
-// const compare=(number)=> number>25;
-// Array.prototype.arr.filtering = function(compare) {
-//            let ans=[]; 
-//            for(let num of this) {
-//                console.log(num);
-//                if(compare(num)) {
-//                   ans.push(num)     
-//                }
-//            } 
-//            return ans;         
-// }
 
 
 
-// const newArr=arr.filtering((num)=>num>25);
-// console.log(newArr);
 
-// const a=[1,2,3,4,5,6,4,7,8];
+// real world use case 
 
-// const answer=a.filtering((num)=>num>25);
-
-
-// // map 
 
 
 const products = [
@@ -84,21 +79,15 @@ const products = [
 ];
 
 
-// const  newProduct = products.filter((product)=> product.price>50);
+// i want element which prices is greater then 1000
+
+// const newProduct = products.filter((product) => product.price > 10);
 // console.log(newProduct);
 
 
-// const  newProduct = products.filter((product)=> product.price>50).sort((a,b)=>b.price-a.price);
-// console.log(newProduct);
+// i want product based on the price sorted order 
 
-// map
-
-// const  newProduct = products.map((product)=> ({name: product.name,price : product.price}));
-// console.log(newProduct);
+const newProduct = products.filter((product) => product.price > 10).sort((a,b)=>b.price - a.price);
+console.log(newProduct)
 
 
-
-
-// const  newProduct = products.map((product)=> ({name: product.name,price : product.price}).sort((a,b)=>b.price-a.price));
-// console.log(newProduct);
- 
