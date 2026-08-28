@@ -195,7 +195,6 @@ temp[0].style.backgroundColor="blue";
 
 
 
-
 // className
 
 // const x=document.querySelector(".third"); // return first occurecce of class third

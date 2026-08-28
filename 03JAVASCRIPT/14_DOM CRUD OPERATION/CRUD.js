@@ -132,11 +132,6 @@ console.log(unorderlist);
 
 
 
-
-
-
-
-
 // document.getElementById("rajneesh").textContent="pooja";
 
 
